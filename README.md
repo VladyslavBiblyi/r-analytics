@@ -1,6 +1,6 @@
 # Customer analytics and visualization in R
 
-[Portfolio](https://github.com/VladyslavBiblyi/Portfolio) · [Python statistics](https://github.com/VladyslavBiblyi/python-course-projects)
+[Portfolio](https://github.com/VladyslavBiblyi/Portfolio) · [Python statistics](https://github.com/VladyslavBiblyi/python-analytics)
 
 ## [Marathon performance explorer](shiny/)
 
