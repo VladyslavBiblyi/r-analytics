@@ -8,7 +8,7 @@ Explore 200 runners in a Shiny app. In the full sample, runners who trained 10 m
 
 ![Marathon finish time by weekly training distance](shiny/training.svg)
 
-## More coursework
+## Customer behavior and business modeling
 
 | Project | Question | Main tools |
 | --- | --- | --- |
@@ -24,3 +24,5 @@ Download or clone the repository. In R, start from the repository root and insta
 install.packages(c("shiny", "tidyverse", "DT"))
 shiny::runApp("shiny")
 ```
+
+These projects grew out of university work in applied analytics.
