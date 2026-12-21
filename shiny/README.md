@@ -1,22 +1,22 @@
-# Shiny Dashboard: Marathon Performance Explorer
+# Marathon performance explorer
 
-This project is an interactive Shiny web application that allows users to explore marathon runner performance. Users can filter by gender, age range, weekly training miles, and race conditions, and view results through scatterplots, histograms, boxplots, summary statistics, and a dynamic data table.
+[App source](app.R) · [Runner data](marathon_runs.csv) · [All R projects](../)
 
-## Features
-- Interactive filtering of runner attributes
-- Multiple plot types (scatter, histogram, boxplot)
-- Adjustable axes and color mappings
-- Reactive summary statistics
-- Searchable and filterable data table
+How much does training volume tell us about finish time? Across 200 runners the fitted slope is **−0.73 minutes per additional weekly mile**. Mileage alone explains about 29% of the variation. Training decisions, experience and race conditions could all influence the relationship.
 
-## Skills Demonstrated
-- Shiny UI and server structure (`ui`, `server`)
-- Reactive expressions and dynamic plots
-- `ggplot2` visualization in reactive contexts
-- Building full interactive analytical tools
+![Static preview of mileage and finish time with a linear fit](training.svg)
 
-## Key Files
-- marathon-shiny-dashboard.R
-- Dataset: marathon_runs.csv
+## Try the app
 
-This project demonstrates my ability to build interactive dashboards for exploratory analytics.
+From the repository root in R:
+
+```r
+install.packages(c("shiny", "tidyverse", "DT"))
+shiny::runApp("shiny")
+```
+
+1. Start with weekly miles and finish time. Color the points by corral.
+2. Adjust the age and mileage sliders. Check **Summary** to see how many runners remain.
+3. Switch to the histogram or boxplot. Open **Data** to inspect individual observations.
+
+To reproduce the unfiltered trend in the preview, run `summary(lm(FinishTimeMin ~ WeeklyMiles, data = read.csv("shiny/marathon_runs.csv")))`.

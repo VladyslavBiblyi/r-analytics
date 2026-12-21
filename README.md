@@ -1,14 +1,26 @@
-# 🇷 R Course Projects
+# Customer analytics and visualization in R
 
-This folder contains a collection of R projects completed across my coursework, showcasing skills 
-in data cleaning, statistical modeling, exploratory analysis, and interactive app development. 
-The projects span logistic regression, multiple and polynomial regression, full data-wrangling pipelines, 
-customer analytics, and the creation of a Shiny dashboard using real-world datasets.
+[Portfolio](https://github.com/VladyslavBiblyi/Portfolio) · [Python statistics](https://github.com/VladyslavBiblyi/python-course-projects)
 
-Each subfolder includes reproducible R scripts, datasets, and a brief README describing the project’s purpose, methods, and key insights.
+## [Marathon performance explorer](shiny/)
 
-## Projects Included
-- **Logistic Regression Admissions Model** - predicting graduate school admission outcomes  
-- **Marketing & Productivity Regression** - analyzing revenue drivers and employee performance  
-- **Subscription Customer Data Cleaning Pipeline** - end-to-end cleaning, modeling, and segmentation  
-- **Marathon Shiny Dashboard** - an interactive web app for exploring runner performance  
+Explore 200 runners in a Shiny app. In the full sample, runners who trained 10 more miles per week finished about **7.3 minutes faster** on average according to a simple linear fit. Try narrowing the age range to see how the pattern changes.
+
+![Marathon finish time by weekly training distance](shiny/training.svg)
+
+## More coursework
+
+| Project | Question | Main tools |
+| --- | --- | --- |
+| [Subscription customers](data-cleaning/) | How do duplicate IDs and inconsistent plans affect the analysis? | tidyverse, janitor, k-means |
+| [Marketing and productivity](regressions/) | Does adding a predictor improve the model? | readxl, linear models, ANOVA |
+| [Graduate admissions](logistic-regression-admissions-model/) | How does a decision threshold affect prediction errors? | Logistic regression, ROCR, pROC |
+
+## Run locally
+
+Download or clone the repository. In R, start from the repository root and install the packages for the project you want. Each subfolder has its own instructions. For the dashboard:
+
+```r
+install.packages(c("shiny", "tidyverse", "DT"))
+shiny::runApp("shiny")
+```

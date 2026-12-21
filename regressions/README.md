@@ -11,8 +11,15 @@ This project contains two applied regression analyses.
 - Polynomial (quadratic) regression
 - Hypothesis testing and interpretation
 
-## Key Files
-- marketing-and-productivity-regression.R
-- Data files: `marketing_channel_sales.xlsx`, `employee_productivity_hours.xlsx`
+## Run the analysis
 
-This project highlights modeling, diagnostics, and real-world interpretation in business analytics.
+[Source code](data_marketing_dataset.R) · [All R projects](../)
+
+From the repository root in R:
+
+```r
+install.packages(c("readxl"))
+source("regressions/data_marketing_dataset.R", chdir = TRUE, echo = TRUE)
+```
+
+The [marketing](marketing_channel_sales.xlsx) and [productivity](employee_productivity_hours.xlsx) workbooks are included. The quadratic curve holds experience at its median.

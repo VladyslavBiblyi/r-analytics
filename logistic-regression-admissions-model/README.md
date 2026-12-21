@@ -10,8 +10,15 @@ The analysis evaluates predictors such as GRE score, GPA, and institutional rank
 - ROC curve creation and threshold optimization
 - Confusion matrix classification
 
-## Key Files
-- logistic-regression-admissions-model.R
-- Dataset loaded from UCLA Stats website
+## Run the analysis
 
-This project illustrates my ability to work with classification models, interpret coefficients, and evaluate predictive performance.
+[Source code](logistic-regression-admissions-model.R) · [All R projects](../)
+
+From the repository root in R:
+
+```r
+install.packages(c("pscl", "ROCR", "pROC"))
+source("logistic-regression-admissions-model/logistic-regression-admissions-model.R", chdir = TRUE, echo = TRUE)
+```
+
+The script downloads the sample from UCLA and requires internet access. The ROC curve and cutoff comparisons use the training data, so they describe in-sample fit.

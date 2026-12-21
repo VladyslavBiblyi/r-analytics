@@ -13,8 +13,15 @@ ANOVA, multiple regression, clustering, and logistic regression to explore custo
 - K-means clustering for customer segmentation
 - Logistic regression for churn prediction
 
-## Key Files
-- subscription-customer-data-cleaning.R
-- Dataset: subscription_customers_raw.csv
+## Run the analysis
 
-This project simulates a professional data-cleaning and modeling pipeline commonly used in analytics roles.
+[Source code](subscription-customer-data-cleaning.R) · [All R projects](../)
+
+From the repository root in R:
+
+```r
+install.packages(c("tidyverse", "janitor"))
+source("data-cleaning/subscription-customer-data-cleaning.R", chdir = TRUE, echo = TRUE)
+```
+
+The [raw CSV](subscription_customers_raw.csv) includes a negative age and negative spending. The script flags these values before median imputation. The final churn table measures in-sample fit.
