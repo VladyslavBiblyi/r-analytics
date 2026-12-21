@@ -4,7 +4,7 @@
 
 ## [Marathon performance explorer](shiny/)
 
-Explore 200 runners in a Shiny app. In the full sample, runners who trained 10 more miles per week finished about **7.3 minutes faster** on average according to a simple linear fit. Try narrowing the age range to see how the pattern changes.
+[Explore 200 runners in your browser](shiny/README.md) with R Shiny. In the full sample, runners who trained 10 more miles per week finished about **7.3 minutes faster** on average according to a simple linear fit. Try narrowing the age range to see how the pattern changes.
 
 ![Marathon finish time by weekly training distance](shiny/training.svg)
 
@@ -21,8 +21,6 @@ Explore 200 runners in a Shiny app. In the full sample, runners who trained 10 m
 Download or clone the repository. In R, start from the repository root and install the packages for the project you want. Each subfolder has its own instructions. For the dashboard:
 
 ```r
-install.packages(c("shiny", "tidyverse", "DT"))
+install.packages(c("shiny", "dplyr", "ggplot2", "DT"))
 shiny::runApp("shiny")
 ```
-
-These projects grew out of university work in applied analytics.
